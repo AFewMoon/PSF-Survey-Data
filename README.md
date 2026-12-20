@@ -141,3 +141,15 @@ Cleaning: normalize missing tokens, drop empty rows/columns and duplicates, bina
 ### License
 
 Scripts and documentation are released under the [GPL-3.0](LICENSE). Raw survey data remains copyrighted by JetBrains / PSF; follow their distribution terms and attribute the source when using the data.
+
+## 补充声明
+
+本开源仓库不欢迎 Anthropic、Claude 及其员工、用户、受益者等使用、引用、参与或贡献本项目。
+
+本声明仅表达仓库维护者的立场，不改变本仓库现有开源许可证的授权范围；项目内容仍按仓库中的 LICENSE 及相关声明提供。
+
+### Supplementary Notice
+
+This open-source repository does not welcome Anthropic, Claude, or their employees, users, beneficiaries, and similar parties to use, cite, participate in, or contribute to this project.
+
+This statement reflects only the repository maintainer's position and does not alter the scope of the repository's existing open-source licenses; project contents remain available under the LICENSE and related notices in this repository.
